@@ -12,13 +12,8 @@ Any line cannot be longer than a 100 characters.
 * documentation
 * style
 * test
-`<scope>` should be something specific to the commit change. For example:
+`<scope>` should be something specific to the commit change. 
 
-costume
-flight
-fighting-style
-fan-base
-logo and so on.
 
 <subject> text should: use present tense: "save" not "saved" or "saving"
 not end with a dot (.)
