@@ -4,14 +4,14 @@ Any line cannot be longer than a 100 characters.
 
 **Subject line** `<type>` should be:
 
-feature
-bug
-chore
-release
-refactor
-documentation
-style
-test
+-feature
+-bug
+-chore
+-release
+-refactor
+-documentation
+-style
+-test
 `<scope>` should be something specific to the commit change. For example:
 
 costume
@@ -19,17 +19,14 @@ flight
 fighting-style
 fan-base
 logo and so on.
-<subject> text should:
 
-use present tense: "save" not "saved" or "saving"
-not capitalize first letter i.e no "Carry to safety"
+<subject> text should: use present tense: "save" not "saved" or "saving"
 not end with a dot (.)
+
 **Message body (optional)** If a body is to be written, it should be written in the present tense.
 
 **Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as shown in the example below:
 
-Start #345
-
-or in a case of multiple issues:
+Start #345 or in a case of multiple issues:
 
 Finishes #5438233, #5891837, #4988398
