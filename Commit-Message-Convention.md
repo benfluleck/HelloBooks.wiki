@@ -4,14 +4,14 @@ Any line cannot be longer than a 100 characters.
 
 **Subject line** `<type>` should be:
 
--feature
--bug
--chore
--release
--refactor
--documentation
--style
--test
+* feature
+* bug
+* chore
+* release
+* refactor
+* documentation
+* style
+* test
 `<scope>` should be something specific to the commit change. For example:
 
 costume
