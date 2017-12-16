@@ -1,5 +1,7 @@
 Answers to questions about HelloBooks
 
+<!-- toc -->
+
 * [HelloBooks](#hellobooks)
   * [What is Hello Books?](#what-is-hello-books)
   * [Where can I learn more about Hello Books?](#where-can-i-learn-more-about-hello-books)
@@ -13,6 +15,11 @@ Answers to questions about HelloBooks
   * [What are the levels available in the library](#what-levels-are-available-in-the-library)
   * [How do you change to a higher user level in the library](#how-do-you-change-user-levels)
 
+<!-- toc stop -->
+
+## HelloBooks
+
+### What is Hello Books?
 
 
 
