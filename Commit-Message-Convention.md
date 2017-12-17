@@ -1,4 +1,4 @@
-`<type>(<scope>): <subject>``<BLANK LINE> <body> <BLANK LINE> <footer>`
+`<type>(<scope>): <subject> <BLANK LINE> <body> <BLANK LINE> <footer>`
 
 Any line cannot be longer than a 100 characters.
 
